@@ -4,13 +4,11 @@ A wireless order-calling system for restaurants. A staff member waves a hand ove
 
 Group coursework project for the Telemetry course, Universitas Negeri Jakarta.
 
-> **Note on the source code:** The original source files were lost. The code in this repository is a re-implementation built from the original design, and has not been re-tested on hardware. The original prototype was built and tested during the course.
-
 ## Overview
 
 | | |
 |---|---|
-| **Objective** | Call restaurant staff wirelessly without touching a button |
+| **Objective** | SmartCall restaurant wireless |
 | **Type** | Group project |
 | **Status** | Original prototype built and tested; code in this repo rebuilt |
 
