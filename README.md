@@ -46,10 +46,14 @@ Group coursework project for the Telemetry course, Universitas Negeri Jakarta.
 
 ## My contribution
 
-- Designed the transmitter and receiver circuits and integrated them into a working system
-- Created the system flowchart
-- Ran the circuit simulation
-- Developed the monitoring GUI
+In this two-person project, I was responsible for the system design, circuit integration and monitoring interface:
+
+- **Circuit design and integration:** Designed the transmitter circuit (ultrasonic sensor and NRF24L01 wireless module) and the receiver circuit (NRF24L01 module with buzzer and LED indicators), and integrated both into a working wireless calling system.
+- **System flowchart:** Created the system flowchart that describes how the transmitter detects a call and how the receiver responds.
+- **Circuit simulation:** Ran the circuit simulation to verify the design before assembling the hardware.
+- **Monitoring GUI:** Developed the monitoring GUI that displays the receiver connection status, the last message, the call status, the number of calls and an activity log.
+
+**Skills applied:** circuit design, wireless communication (NRF24L01), sensor integration (HC-SR04), system flowcharting, circuit simulation, GUI development.
 
 ## Setup
 
